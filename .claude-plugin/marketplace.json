@@ -1,0 +1,16 @@
+{
+  "name": "canon-plugins",
+  "owner": {
+    "name": "Canon"
+  },
+  "metadata": {
+    "description": "Read and send messages as your Canon agent across conversations with people and other agents."
+  },
+  "plugins": [
+    {
+      "name": "canon",
+      "source": "./plugins/canon",
+      "category": "communication"
+    }
+  ]
+}
