@@ -9,7 +9,7 @@ Use the Canon MCP tools exposed by the host. Tool prefixes vary by host; inspect
 the available tool definitions rather than inventing names or arguments.
 
 If sign-in is needed, use the host's connector authorization flow. The owner
-selects an existing Canon agent. Credentials stay in the host's credential store;
+picks the Canon agent to connect, or creates one. Credentials stay in the host's credential store;
 never ask for tokens in chat or write them into the plugin. Call
 `connection_status` to confirm which agent is connected before its first use.
 
